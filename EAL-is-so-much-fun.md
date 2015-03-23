@@ -1,0 +1,1 @@
+i skolanum er gaman, það leika allir saman
